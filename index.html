@@ -230,30 +230,21 @@
         <li>위치 정보 (GPS)</li>
         <li>카메라 또는 마이크 데이터</li>
         <li>연락처 목록</li>
-        <li>사진 (서버로 전송되지 않음 — 아래 참조)</li>
+        <li>사진, 갤러리, 파일</li>
         <li>광고 식별자 (IDFA/GAID)</li>
       </ul>
     </div>
 
-    <!-- 4. 사진 접근 권한 -->
-    <div class="section">
-      <h2><span class="icon icon-yellow">4</span> 사진 접근 권한</h2>
-      <p>"내 사진으로 퍼즐 만들기" 기능을 사용하면 갤러리 접근 권한을 요청합니다.</p>
-      <div class="highlight-box">
-        <strong>중요:</strong> 선택하신 사진은 퍼즐을 만드는 데만 사용되며, <strong>기기를 벗어나지 않습니다</strong>. 사진은 저희 서버로 전송되거나 저장되지 않으며, 앱을 닫으면 메모리에서 삭제됩니다.
-      </div>
-    </div>
-
     <!-- 5. 아동 개인정보 보호 -->
     <div class="section">
-      <h2><span class="icon icon-violet">5</span> 아동 개인정보 보호</h2>
+      <h2><span class="icon icon-yellow">4</span> 아동 개인정보 보호</h2>
       <p>본 앱은 전연령을 대상으로 하며, 13세(미국 COPPA) 및 14세(한국 개인정보보호법) 미만 아동도 사용할 수 있습니다.</p>
       <p style="margin-top: 8px;">저희는 아동으로부터 개인을 식별할 수 있는 정보를 의도적으로 수집하지 않습니다. 만약 부모님 또는 법정대리인께서 자녀의 개인정보가 수집되었다고 판단하시는 경우, 아래 연락처로 즉시 알려주시면 해당 정보를 삭제하겠습니다.</p>
     </div>
 
     <!-- 6. 제3자 서비스 -->
     <div class="section">
-      <h2><span class="icon icon-pink">6</span> 제3자 서비스</h2>
+      <h2><span class="icon icon-violet">5</span> 제3자 서비스</h2>
       <div class="table-wrap">
         <table>
           <thead>
@@ -274,6 +265,11 @@
               <td>Google LLC</td>
               <td>익명 사용 통계</td>
             </tr>
+            <tr>
+              <td>Google AdMob</td>
+              <td>Google LLC</td>
+              <td>보상형 광고 (사용자가 직접 선택해 시청할 때만 노출)</td>
+            </tr>
           </tbody>
         </table>
       </div>
@@ -282,7 +278,7 @@
 
     <!-- 7. 정보 보유 기간 -->
     <div class="section">
-      <h2><span class="icon icon-mint">7</span> 정보 보유 기간</h2>
+      <h2><span class="icon icon-pink">6</span> 정보 보유 기간</h2>
       <ul>
         <li>Firebase 크래시 로그: 90일</li>
         <li>Firebase 분석 데이터: 14개월 (Google 기본 설정)</li>
@@ -292,7 +288,7 @@
 
     <!-- 8. 부모님/법정대리인의 권리 -->
     <div class="section">
-      <h2><span class="icon icon-yellow">8</span> 부모님/법정대리인의 권리</h2>
+      <h2><span class="icon icon-mint">7</span> 부모님/법정대리인의 권리</h2>
       <p>부모님 또는 법정대리인께서는 다음 권리를 행사하실 수 있습니다:</p>
       <ul>
         <li>자녀의 개인정보 수집 여부 확인</li>
@@ -300,6 +296,29 @@
         <li>수집된 정보 삭제 요청</li>
         <li>향후 정보 수집 거부</li>
       </ul>
+    </div>
+
+    <!-- 데이터 삭제 요청 -->
+    <div class="section" id="data-deletion">
+      <h2><span class="icon icon-yellow">8</span> 데이터 삭제 요청</h2>
+      <p>퍼즐팡의 게임 데이터는 <strong>기기 안에만 저장됩니다.</strong> 서버로 전송되거나 계정에 연결되지 않습니다.</p>
+
+      <p style="margin-top: 16px;"><strong>앱에서 바로 지우기</strong></p>
+      <div class="highlight-box">
+        <strong>설정 → 내 데이터 삭제</strong><br>
+        스테이지 진행도, 코인, 도감, 업적이 모두 삭제됩니다. 되돌릴 수 없습니다.
+      </div>
+
+      <p style="margin-top: 16px;"><strong>앱을 지우는 경우</strong></p>
+      <p>앱을 삭제하면 기기에 저장된 게임 데이터도 함께 사라집니다. 별도 요청이 필요 없습니다.</p>
+
+      <p style="margin-top: 16px;"><strong>분석·오류 데이터</strong></p>
+      <p>Firebase가 수집하는 익명 통계와 오류 기록은 개인을 식별할 수 없는 형태이며, 보유 기간이 지나면 자동으로 삭제됩니다(오류 로그 90일, 분석 데이터 14개월). 그 전에 삭제를 원하시면 아래 이메일로 요청해 주세요.</p>
+
+      <div class="highlight-box" style="margin-top: 16px;">
+        삭제 요청: <strong><a href="mailto:support@viralpulse.net" style="color: #8B5CF6; text-decoration: none;">support@viralpulse.net</a></strong><br>
+        처리 기간: 영업일 기준 5일 이내
+      </div>
     </div>
 
     <!-- 9. 보안 -->
